@@ -7,7 +7,6 @@
 
 ## 🧑‍💻 About Me
 - 🎓 Chartered Accountancy student, **CA Finalist**
-- 🏭 Articleship experience in statutory audits, limited reviews and IFRS audits of large manufacturing companies
 - 🤖 I build small web tools and Python automations to remove repetitive compliance work
 
 ## 🌐 Live Websites
