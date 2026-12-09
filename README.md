@@ -14,6 +14,7 @@
 | 🚀 Project | 📝 What it does | 🔗 Link |
 |-----------|----------------|--------|
 | **Udyam Downloader** | Download a list of Udyam certificates in just a few minutes | [Open site](https://cb-udyamweb.onrender.com) |
+| **Confirmation Automation** | turns one Excel ledger list into individual party balance confirmation PDFs and ready-to-send Outlook or Gmail drafts in minutes. | [Open site](https://confirmationautomation.onrender.com) |
 | **Mafia Game** | An interactive, discussion-based multiplayer game you can play with friends | [Open site](https://mafia-n8sq.onrender.com) |
 
 > ⏳ **Heads up:** These sites are hosted on Render's free plan. If nobody has visited for a while, they go to sleep, so the **first load can take 30 to 60 seconds**. Please be patient, it's worth the wait! After that, they run normally.
